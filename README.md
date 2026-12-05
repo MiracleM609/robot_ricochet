@@ -121,5 +121,6 @@ them. It exits non-zero and prints per-board detail on any failure.
 python3 check_walls.py
 ```
 
-This was created using Freebuff: https://freebuff.com/?ref=ref-e47f019b-116f-4c79-a572-cbd90ad5cab0&via=rewards_link 
+This was created using Freebuff
+If you want to make your own AI Stuff for free: https://freebuff.com/?ref=ref-e47f019b-116f-4c79-a572-cbd90ad5cab0&via=rewards_link 
 
